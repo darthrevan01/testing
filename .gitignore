@@ -1,0 +1,24 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# IntelliJ project-level settings (optional, safer to ignore entire .idea)
+.idea/**
+
+# Maven
+target/
+
+# Logs
+*.log
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# dependency pom
+dependency-reduced-pom.xml
+
+# Optional: ignore IntelliJ-specific workspace history (safe to ignore)
+out/
